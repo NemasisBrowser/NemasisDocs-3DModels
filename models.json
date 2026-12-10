@@ -1,15 +1,5 @@
 {
-  "base_raw": "https://https://githubusercontent.com/NemesisBrowser/NemasisDocs-3DModels/refs/heads/main/",
-  "categories": [
-    "all",
-    "buildings",
-    "castle",
-    "food",
-    "furniture",
-    "nature",
-    "space",
-    "vehicles"
-  ],
+  "base_raw": "https://https://githubusercontent.com/NemesisBrowser/NemesisDocs-3DModels/refs/heads/main/",
   "count": 147,
   "items": [
     {
@@ -894,5 +884,15 @@
       "category": "vehicles",
       "path": "models/vehicles/transport_vehicle_20.glb"
     }
+  ],
+  "categories": [
+    "all",
+    "buildings",
+    "castle",
+    "food",
+    "furniture",
+    "nature",
+    "space",
+    "vehicles"
   ]
 }
