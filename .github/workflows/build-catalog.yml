@@ -1,4 +1,4 @@
-name: Build 3D Models Catalog
+﻿name: Build 3D Models Catalog
 on:
   push:
     branches: [ main ]
