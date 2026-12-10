@@ -1,0 +1,898 @@
+{
+  "base_raw": "https://https://githubusercontent.com/NemesisBrowser/NemasisDocs-3DModels/refs/heads/main/",
+  "categories": [
+    "all",
+    "buildings",
+    "castle",
+    "food",
+    "furniture",
+    "nature",
+    "space",
+    "vehicles"
+  ],
+  "count": 147,
+  "items": [
+    {
+      "id": "buildings/city_tower_01.glb",
+      "title": "City Tower 01",
+      "category": "buildings",
+      "path": "models/buildings/city_tower_01.glb"
+    },
+    {
+      "id": "buildings/city_tower_02.glb",
+      "title": "City Tower 02",
+      "category": "buildings",
+      "path": "models/buildings/city_tower_02.glb"
+    },
+    {
+      "id": "buildings/city_tower_03.glb",
+      "title": "City Tower 03",
+      "category": "buildings",
+      "path": "models/buildings/city_tower_03.glb"
+    },
+    {
+      "id": "buildings/city_tower_04.glb",
+      "title": "City Tower 04",
+      "category": "buildings",
+      "path": "models/buildings/city_tower_04.glb"
+    },
+    {
+      "id": "buildings/city_tower_05.glb",
+      "title": "City Tower 05",
+      "category": "buildings",
+      "path": "models/buildings/city_tower_05.glb"
+    },
+    {
+      "id": "buildings/city_tower_06.glb",
+      "title": "City Tower 06",
+      "category": "buildings",
+      "path": "models/buildings/city_tower_06.glb"
+    },
+    {
+      "id": "buildings/city_tower_07.glb",
+      "title": "City Tower 07",
+      "category": "buildings",
+      "path": "models/buildings/city_tower_07.glb"
+    },
+    {
+      "id": "buildings/city_tower_08.glb",
+      "title": "City Tower 08",
+      "category": "buildings",
+      "path": "models/buildings/city_tower_08.glb"
+    },
+    {
+      "id": "buildings/city_tower_09.glb",
+      "title": "City Tower 09",
+      "category": "buildings",
+      "path": "models/buildings/city_tower_09.glb"
+    },
+    {
+      "id": "buildings/city_tower_10.glb",
+      "title": "City Tower 10",
+      "category": "buildings",
+      "path": "models/buildings/city_tower_10.glb"
+    },
+    {
+      "id": "buildings/city_tower_11.glb",
+      "title": "City Tower 11",
+      "category": "buildings",
+      "path": "models/buildings/city_tower_11.glb"
+    },
+    {
+      "id": "buildings/city_tower_12.glb",
+      "title": "City Tower 12",
+      "category": "buildings",
+      "path": "models/buildings/city_tower_12.glb"
+    },
+    {
+      "id": "buildings/city_tower_13.glb",
+      "title": "City Tower 13",
+      "category": "buildings",
+      "path": "models/buildings/city_tower_13.glb"
+    },
+    {
+      "id": "buildings/city_tower_14.glb",
+      "title": "City Tower 14",
+      "category": "buildings",
+      "path": "models/buildings/city_tower_14.glb"
+    },
+    {
+      "id": "buildings/city_tower_15.glb",
+      "title": "City Tower 15",
+      "category": "buildings",
+      "path": "models/buildings/city_tower_15.glb"
+    },
+    {
+      "id": "buildings/city_tower_16.glb",
+      "title": "City Tower 16",
+      "category": "buildings",
+      "path": "models/buildings/city_tower_16.glb"
+    },
+    {
+      "id": "buildings/city_tower_17.glb",
+      "title": "City Tower 17",
+      "category": "buildings",
+      "path": "models/buildings/city_tower_17.glb"
+    },
+    {
+      "id": "buildings/city_tower_18.glb",
+      "title": "City Tower 18",
+      "category": "buildings",
+      "path": "models/buildings/city_tower_18.glb"
+    },
+    {
+      "id": "buildings/city_tower_19.glb",
+      "title": "City Tower 19",
+      "category": "buildings",
+      "path": "models/buildings/city_tower_19.glb"
+    },
+    {
+      "id": "buildings/city_tower_20.glb",
+      "title": "City Tower 20",
+      "category": "buildings",
+      "path": "models/buildings/city_tower_20.glb"
+    },
+    {
+      "id": "buildings/office_tower.glb",
+      "title": "Office Tower",
+      "category": "buildings",
+      "path": "models/buildings/office_tower.glb"
+    },
+    {
+      "id": "castle/fortress_tower_01.glb",
+      "title": "Fortress Tower 01",
+      "category": "castle",
+      "path": "models/castle/fortress_tower_01.glb"
+    },
+    {
+      "id": "castle/fortress_tower_02.glb",
+      "title": "Fortress Tower 02",
+      "category": "castle",
+      "path": "models/castle/fortress_tower_02.glb"
+    },
+    {
+      "id": "castle/fortress_tower_03.glb",
+      "title": "Fortress Tower 03",
+      "category": "castle",
+      "path": "models/castle/fortress_tower_03.glb"
+    },
+    {
+      "id": "castle/fortress_tower_04.glb",
+      "title": "Fortress Tower 04",
+      "category": "castle",
+      "path": "models/castle/fortress_tower_04.glb"
+    },
+    {
+      "id": "castle/fortress_tower_05.glb",
+      "title": "Fortress Tower 05",
+      "category": "castle",
+      "path": "models/castle/fortress_tower_05.glb"
+    },
+    {
+      "id": "castle/fortress_tower_06.glb",
+      "title": "Fortress Tower 06",
+      "category": "castle",
+      "path": "models/castle/fortress_tower_06.glb"
+    },
+    {
+      "id": "castle/fortress_tower_07.glb",
+      "title": "Fortress Tower 07",
+      "category": "castle",
+      "path": "models/castle/fortress_tower_07.glb"
+    },
+    {
+      "id": "castle/fortress_tower_08.glb",
+      "title": "Fortress Tower 08",
+      "category": "castle",
+      "path": "models/castle/fortress_tower_08.glb"
+    },
+    {
+      "id": "castle/fortress_tower_09.glb",
+      "title": "Fortress Tower 09",
+      "category": "castle",
+      "path": "models/castle/fortress_tower_09.glb"
+    },
+    {
+      "id": "castle/fortress_tower_10.glb",
+      "title": "Fortress Tower 10",
+      "category": "castle",
+      "path": "models/castle/fortress_tower_10.glb"
+    },
+    {
+      "id": "castle/fortress_tower_11.glb",
+      "title": "Fortress Tower 11",
+      "category": "castle",
+      "path": "models/castle/fortress_tower_11.glb"
+    },
+    {
+      "id": "castle/fortress_tower_12.glb",
+      "title": "Fortress Tower 12",
+      "category": "castle",
+      "path": "models/castle/fortress_tower_12.glb"
+    },
+    {
+      "id": "castle/fortress_tower_13.glb",
+      "title": "Fortress Tower 13",
+      "category": "castle",
+      "path": "models/castle/fortress_tower_13.glb"
+    },
+    {
+      "id": "castle/fortress_tower_14.glb",
+      "title": "Fortress Tower 14",
+      "category": "castle",
+      "path": "models/castle/fortress_tower_14.glb"
+    },
+    {
+      "id": "castle/fortress_tower_15.glb",
+      "title": "Fortress Tower 15",
+      "category": "castle",
+      "path": "models/castle/fortress_tower_15.glb"
+    },
+    {
+      "id": "castle/fortress_tower_16.glb",
+      "title": "Fortress Tower 16",
+      "category": "castle",
+      "path": "models/castle/fortress_tower_16.glb"
+    },
+    {
+      "id": "castle/fortress_tower_17.glb",
+      "title": "Fortress Tower 17",
+      "category": "castle",
+      "path": "models/castle/fortress_tower_17.glb"
+    },
+    {
+      "id": "castle/fortress_tower_18.glb",
+      "title": "Fortress Tower 18",
+      "category": "castle",
+      "path": "models/castle/fortress_tower_18.glb"
+    },
+    {
+      "id": "castle/fortress_tower_19.glb",
+      "title": "Fortress Tower 19",
+      "category": "castle",
+      "path": "models/castle/fortress_tower_19.glb"
+    },
+    {
+      "id": "castle/fortress_tower_20.glb",
+      "title": "Fortress Tower 20",
+      "category": "castle",
+      "path": "models/castle/fortress_tower_20.glb"
+    },
+    {
+      "id": "castle/stone_keep.glb",
+      "title": "Stone Keep",
+      "category": "castle",
+      "path": "models/castle/stone_keep.glb"
+    },
+    {
+      "id": "food/artisan_loaf.glb",
+      "title": "Artisan Loaf",
+      "category": "food",
+      "path": "models/food/artisan_loaf.glb"
+    },
+    {
+      "id": "food/layered_cake_01.glb",
+      "title": "Layered Cake 01",
+      "category": "food",
+      "path": "models/food/layered_cake_01.glb"
+    },
+    {
+      "id": "food/layered_cake_02.glb",
+      "title": "Layered Cake 02",
+      "category": "food",
+      "path": "models/food/layered_cake_02.glb"
+    },
+    {
+      "id": "food/layered_cake_03.glb",
+      "title": "Layered Cake 03",
+      "category": "food",
+      "path": "models/food/layered_cake_03.glb"
+    },
+    {
+      "id": "food/layered_cake_04.glb",
+      "title": "Layered Cake 04",
+      "category": "food",
+      "path": "models/food/layered_cake_04.glb"
+    },
+    {
+      "id": "food/layered_cake_05.glb",
+      "title": "Layered Cake 05",
+      "category": "food",
+      "path": "models/food/layered_cake_05.glb"
+    },
+    {
+      "id": "food/layered_cake_06.glb",
+      "title": "Layered Cake 06",
+      "category": "food",
+      "path": "models/food/layered_cake_06.glb"
+    },
+    {
+      "id": "food/layered_cake_07.glb",
+      "title": "Layered Cake 07",
+      "category": "food",
+      "path": "models/food/layered_cake_07.glb"
+    },
+    {
+      "id": "food/layered_cake_08.glb",
+      "title": "Layered Cake 08",
+      "category": "food",
+      "path": "models/food/layered_cake_08.glb"
+    },
+    {
+      "id": "food/layered_cake_09.glb",
+      "title": "Layered Cake 09",
+      "category": "food",
+      "path": "models/food/layered_cake_09.glb"
+    },
+    {
+      "id": "food/layered_cake_10.glb",
+      "title": "Layered Cake 10",
+      "category": "food",
+      "path": "models/food/layered_cake_10.glb"
+    },
+    {
+      "id": "food/layered_cake_11.glb",
+      "title": "Layered Cake 11",
+      "category": "food",
+      "path": "models/food/layered_cake_11.glb"
+    },
+    {
+      "id": "food/layered_cake_12.glb",
+      "title": "Layered Cake 12",
+      "category": "food",
+      "path": "models/food/layered_cake_12.glb"
+    },
+    {
+      "id": "food/layered_cake_13.glb",
+      "title": "Layered Cake 13",
+      "category": "food",
+      "path": "models/food/layered_cake_13.glb"
+    },
+    {
+      "id": "food/layered_cake_14.glb",
+      "title": "Layered Cake 14",
+      "category": "food",
+      "path": "models/food/layered_cake_14.glb"
+    },
+    {
+      "id": "food/layered_cake_15.glb",
+      "title": "Layered Cake 15",
+      "category": "food",
+      "path": "models/food/layered_cake_15.glb"
+    },
+    {
+      "id": "food/layered_cake_16.glb",
+      "title": "Layered Cake 16",
+      "category": "food",
+      "path": "models/food/layered_cake_16.glb"
+    },
+    {
+      "id": "food/layered_cake_17.glb",
+      "title": "Layered Cake 17",
+      "category": "food",
+      "path": "models/food/layered_cake_17.glb"
+    },
+    {
+      "id": "food/layered_cake_18.glb",
+      "title": "Layered Cake 18",
+      "category": "food",
+      "path": "models/food/layered_cake_18.glb"
+    },
+    {
+      "id": "food/layered_cake_19.glb",
+      "title": "Layered Cake 19",
+      "category": "food",
+      "path": "models/food/layered_cake_19.glb"
+    },
+    {
+      "id": "food/layered_cake_20.glb",
+      "title": "Layered Cake 20",
+      "category": "food",
+      "path": "models/food/layered_cake_20.glb"
+    },
+    {
+      "id": "furniture/modern_table.glb",
+      "title": "Modern Table",
+      "category": "furniture",
+      "path": "models/furniture/modern_table.glb"
+    },
+    {
+      "id": "furniture/table_desk_01.glb",
+      "title": "Table Desk 01",
+      "category": "furniture",
+      "path": "models/furniture/table_desk_01.glb"
+    },
+    {
+      "id": "furniture/table_desk_02.glb",
+      "title": "Table Desk 02",
+      "category": "furniture",
+      "path": "models/furniture/table_desk_02.glb"
+    },
+    {
+      "id": "furniture/table_desk_03.glb",
+      "title": "Table Desk 03",
+      "category": "furniture",
+      "path": "models/furniture/table_desk_03.glb"
+    },
+    {
+      "id": "furniture/table_desk_04.glb",
+      "title": "Table Desk 04",
+      "category": "furniture",
+      "path": "models/furniture/table_desk_04.glb"
+    },
+    {
+      "id": "furniture/table_desk_05.glb",
+      "title": "Table Desk 05",
+      "category": "furniture",
+      "path": "models/furniture/table_desk_05.glb"
+    },
+    {
+      "id": "furniture/table_desk_06.glb",
+      "title": "Table Desk 06",
+      "category": "furniture",
+      "path": "models/furniture/table_desk_06.glb"
+    },
+    {
+      "id": "furniture/table_desk_07.glb",
+      "title": "Table Desk 07",
+      "category": "furniture",
+      "path": "models/furniture/table_desk_07.glb"
+    },
+    {
+      "id": "furniture/table_desk_08.glb",
+      "title": "Table Desk 08",
+      "category": "furniture",
+      "path": "models/furniture/table_desk_08.glb"
+    },
+    {
+      "id": "furniture/table_desk_09.glb",
+      "title": "Table Desk 09",
+      "category": "furniture",
+      "path": "models/furniture/table_desk_09.glb"
+    },
+    {
+      "id": "furniture/table_desk_10.glb",
+      "title": "Table Desk 10",
+      "category": "furniture",
+      "path": "models/furniture/table_desk_10.glb"
+    },
+    {
+      "id": "furniture/table_desk_11.glb",
+      "title": "Table Desk 11",
+      "category": "furniture",
+      "path": "models/furniture/table_desk_11.glb"
+    },
+    {
+      "id": "furniture/table_desk_12.glb",
+      "title": "Table Desk 12",
+      "category": "furniture",
+      "path": "models/furniture/table_desk_12.glb"
+    },
+    {
+      "id": "furniture/table_desk_13.glb",
+      "title": "Table Desk 13",
+      "category": "furniture",
+      "path": "models/furniture/table_desk_13.glb"
+    },
+    {
+      "id": "furniture/table_desk_14.glb",
+      "title": "Table Desk 14",
+      "category": "furniture",
+      "path": "models/furniture/table_desk_14.glb"
+    },
+    {
+      "id": "furniture/table_desk_15.glb",
+      "title": "Table Desk 15",
+      "category": "furniture",
+      "path": "models/furniture/table_desk_15.glb"
+    },
+    {
+      "id": "furniture/table_desk_16.glb",
+      "title": "Table Desk 16",
+      "category": "furniture",
+      "path": "models/furniture/table_desk_16.glb"
+    },
+    {
+      "id": "furniture/table_desk_17.glb",
+      "title": "Table Desk 17",
+      "category": "furniture",
+      "path": "models/furniture/table_desk_17.glb"
+    },
+    {
+      "id": "furniture/table_desk_18.glb",
+      "title": "Table Desk 18",
+      "category": "furniture",
+      "path": "models/furniture/table_desk_18.glb"
+    },
+    {
+      "id": "furniture/table_desk_19.glb",
+      "title": "Table Desk 19",
+      "category": "furniture",
+      "path": "models/furniture/table_desk_19.glb"
+    },
+    {
+      "id": "furniture/table_desk_20.glb",
+      "title": "Table Desk 20",
+      "category": "furniture",
+      "path": "models/furniture/table_desk_20.glb"
+    },
+    {
+      "id": "nature/forest_tree_01.glb",
+      "title": "Forest Tree 01",
+      "category": "nature",
+      "path": "models/nature/forest_tree_01.glb"
+    },
+    {
+      "id": "nature/forest_tree_02.glb",
+      "title": "Forest Tree 02",
+      "category": "nature",
+      "path": "models/nature/forest_tree_02.glb"
+    },
+    {
+      "id": "nature/forest_tree_03.glb",
+      "title": "Forest Tree 03",
+      "category": "nature",
+      "path": "models/nature/forest_tree_03.glb"
+    },
+    {
+      "id": "nature/forest_tree_04.glb",
+      "title": "Forest Tree 04",
+      "category": "nature",
+      "path": "models/nature/forest_tree_04.glb"
+    },
+    {
+      "id": "nature/forest_tree_05.glb",
+      "title": "Forest Tree 05",
+      "category": "nature",
+      "path": "models/nature/forest_tree_05.glb"
+    },
+    {
+      "id": "nature/forest_tree_06.glb",
+      "title": "Forest Tree 06",
+      "category": "nature",
+      "path": "models/nature/forest_tree_06.glb"
+    },
+    {
+      "id": "nature/forest_tree_07.glb",
+      "title": "Forest Tree 07",
+      "category": "nature",
+      "path": "models/nature/forest_tree_07.glb"
+    },
+    {
+      "id": "nature/forest_tree_08.glb",
+      "title": "Forest Tree 08",
+      "category": "nature",
+      "path": "models/nature/forest_tree_08.glb"
+    },
+    {
+      "id": "nature/forest_tree_09.glb",
+      "title": "Forest Tree 09",
+      "category": "nature",
+      "path": "models/nature/forest_tree_09.glb"
+    },
+    {
+      "id": "nature/forest_tree_10.glb",
+      "title": "Forest Tree 10",
+      "category": "nature",
+      "path": "models/nature/forest_tree_10.glb"
+    },
+    {
+      "id": "nature/forest_tree_11.glb",
+      "title": "Forest Tree 11",
+      "category": "nature",
+      "path": "models/nature/forest_tree_11.glb"
+    },
+    {
+      "id": "nature/forest_tree_12.glb",
+      "title": "Forest Tree 12",
+      "category": "nature",
+      "path": "models/nature/forest_tree_12.glb"
+    },
+    {
+      "id": "nature/forest_tree_13.glb",
+      "title": "Forest Tree 13",
+      "category": "nature",
+      "path": "models/nature/forest_tree_13.glb"
+    },
+    {
+      "id": "nature/forest_tree_14.glb",
+      "title": "Forest Tree 14",
+      "category": "nature",
+      "path": "models/nature/forest_tree_14.glb"
+    },
+    {
+      "id": "nature/forest_tree_15.glb",
+      "title": "Forest Tree 15",
+      "category": "nature",
+      "path": "models/nature/forest_tree_15.glb"
+    },
+    {
+      "id": "nature/forest_tree_16.glb",
+      "title": "Forest Tree 16",
+      "category": "nature",
+      "path": "models/nature/forest_tree_16.glb"
+    },
+    {
+      "id": "nature/forest_tree_17.glb",
+      "title": "Forest Tree 17",
+      "category": "nature",
+      "path": "models/nature/forest_tree_17.glb"
+    },
+    {
+      "id": "nature/forest_tree_18.glb",
+      "title": "Forest Tree 18",
+      "category": "nature",
+      "path": "models/nature/forest_tree_18.glb"
+    },
+    {
+      "id": "nature/forest_tree_19.glb",
+      "title": "Forest Tree 19",
+      "category": "nature",
+      "path": "models/nature/forest_tree_19.glb"
+    },
+    {
+      "id": "nature/forest_tree_20.glb",
+      "title": "Forest Tree 20",
+      "category": "nature",
+      "path": "models/nature/forest_tree_20.glb"
+    },
+    {
+      "id": "nature/pine_block.glb",
+      "title": "Pine Block",
+      "category": "nature",
+      "path": "models/nature/pine_block.glb"
+    },
+    {
+      "id": "space/orbital_craft_01.glb",
+      "title": "Orbital Craft 01",
+      "category": "space",
+      "path": "models/space/orbital_craft_01.glb"
+    },
+    {
+      "id": "space/orbital_craft_02.glb",
+      "title": "Orbital Craft 02",
+      "category": "space",
+      "path": "models/space/orbital_craft_02.glb"
+    },
+    {
+      "id": "space/orbital_craft_03.glb",
+      "title": "Orbital Craft 03",
+      "category": "space",
+      "path": "models/space/orbital_craft_03.glb"
+    },
+    {
+      "id": "space/orbital_craft_04.glb",
+      "title": "Orbital Craft 04",
+      "category": "space",
+      "path": "models/space/orbital_craft_04.glb"
+    },
+    {
+      "id": "space/orbital_craft_05.glb",
+      "title": "Orbital Craft 05",
+      "category": "space",
+      "path": "models/space/orbital_craft_05.glb"
+    },
+    {
+      "id": "space/orbital_craft_06.glb",
+      "title": "Orbital Craft 06",
+      "category": "space",
+      "path": "models/space/orbital_craft_06.glb"
+    },
+    {
+      "id": "space/orbital_craft_07.glb",
+      "title": "Orbital Craft 07",
+      "category": "space",
+      "path": "models/space/orbital_craft_07.glb"
+    },
+    {
+      "id": "space/orbital_craft_08.glb",
+      "title": "Orbital Craft 08",
+      "category": "space",
+      "path": "models/space/orbital_craft_08.glb"
+    },
+    {
+      "id": "space/orbital_craft_09.glb",
+      "title": "Orbital Craft 09",
+      "category": "space",
+      "path": "models/space/orbital_craft_09.glb"
+    },
+    {
+      "id": "space/orbital_craft_10.glb",
+      "title": "Orbital Craft 10",
+      "category": "space",
+      "path": "models/space/orbital_craft_10.glb"
+    },
+    {
+      "id": "space/orbital_craft_11.glb",
+      "title": "Orbital Craft 11",
+      "category": "space",
+      "path": "models/space/orbital_craft_11.glb"
+    },
+    {
+      "id": "space/orbital_craft_12.glb",
+      "title": "Orbital Craft 12",
+      "category": "space",
+      "path": "models/space/orbital_craft_12.glb"
+    },
+    {
+      "id": "space/orbital_craft_13.glb",
+      "title": "Orbital Craft 13",
+      "category": "space",
+      "path": "models/space/orbital_craft_13.glb"
+    },
+    {
+      "id": "space/orbital_craft_14.glb",
+      "title": "Orbital Craft 14",
+      "category": "space",
+      "path": "models/space/orbital_craft_14.glb"
+    },
+    {
+      "id": "space/orbital_craft_15.glb",
+      "title": "Orbital Craft 15",
+      "category": "space",
+      "path": "models/space/orbital_craft_15.glb"
+    },
+    {
+      "id": "space/orbital_craft_16.glb",
+      "title": "Orbital Craft 16",
+      "category": "space",
+      "path": "models/space/orbital_craft_16.glb"
+    },
+    {
+      "id": "space/orbital_craft_17.glb",
+      "title": "Orbital Craft 17",
+      "category": "space",
+      "path": "models/space/orbital_craft_17.glb"
+    },
+    {
+      "id": "space/orbital_craft_18.glb",
+      "title": "Orbital Craft 18",
+      "category": "space",
+      "path": "models/space/orbital_craft_18.glb"
+    },
+    {
+      "id": "space/orbital_craft_19.glb",
+      "title": "Orbital Craft 19",
+      "category": "space",
+      "path": "models/space/orbital_craft_19.glb"
+    },
+    {
+      "id": "space/orbital_craft_20.glb",
+      "title": "Orbital Craft 20",
+      "category": "space",
+      "path": "models/space/orbital_craft_20.glb"
+    },
+    {
+      "id": "space/orbital_module.glb",
+      "title": "Orbital Module",
+      "category": "space",
+      "path": "models/space/orbital_module.glb"
+    },
+    {
+      "id": "vehicles/cargo_van.glb",
+      "title": "Cargo Van",
+      "category": "vehicles",
+      "path": "models/vehicles/cargo_van.glb"
+    },
+    {
+      "id": "vehicles/transport_vehicle_01.glb",
+      "title": "Transport Vehicle 01",
+      "category": "vehicles",
+      "path": "models/vehicles/transport_vehicle_01.glb"
+    },
+    {
+      "id": "vehicles/transport_vehicle_02.glb",
+      "title": "Transport Vehicle 02",
+      "category": "vehicles",
+      "path": "models/vehicles/transport_vehicle_02.glb"
+    },
+    {
+      "id": "vehicles/transport_vehicle_03.glb",
+      "title": "Transport Vehicle 03",
+      "category": "vehicles",
+      "path": "models/vehicles/transport_vehicle_03.glb"
+    },
+    {
+      "id": "vehicles/transport_vehicle_04.glb",
+      "title": "Transport Vehicle 04",
+      "category": "vehicles",
+      "path": "models/vehicles/transport_vehicle_04.glb"
+    },
+    {
+      "id": "vehicles/transport_vehicle_05.glb",
+      "title": "Transport Vehicle 05",
+      "category": "vehicles",
+      "path": "models/vehicles/transport_vehicle_05.glb"
+    },
+    {
+      "id": "vehicles/transport_vehicle_06.glb",
+      "title": "Transport Vehicle 06",
+      "category": "vehicles",
+      "path": "models/vehicles/transport_vehicle_06.glb"
+    },
+    {
+      "id": "vehicles/transport_vehicle_07.glb",
+      "title": "Transport Vehicle 07",
+      "category": "vehicles",
+      "path": "models/vehicles/transport_vehicle_07.glb"
+    },
+    {
+      "id": "vehicles/transport_vehicle_08.glb",
+      "title": "Transport Vehicle 08",
+      "category": "vehicles",
+      "path": "models/vehicles/transport_vehicle_08.glb"
+    },
+    {
+      "id": "vehicles/transport_vehicle_09.glb",
+      "title": "Transport Vehicle 09",
+      "category": "vehicles",
+      "path": "models/vehicles/transport_vehicle_09.glb"
+    },
+    {
+      "id": "vehicles/transport_vehicle_10.glb",
+      "title": "Transport Vehicle 10",
+      "category": "vehicles",
+      "path": "models/vehicles/transport_vehicle_10.glb"
+    },
+    {
+      "id": "vehicles/transport_vehicle_11.glb",
+      "title": "Transport Vehicle 11",
+      "category": "vehicles",
+      "path": "models/vehicles/transport_vehicle_11.glb"
+    },
+    {
+      "id": "vehicles/transport_vehicle_12.glb",
+      "title": "Transport Vehicle 12",
+      "category": "vehicles",
+      "path": "models/vehicles/transport_vehicle_12.glb"
+    },
+    {
+      "id": "vehicles/transport_vehicle_13.glb",
+      "title": "Transport Vehicle 13",
+      "category": "vehicles",
+      "path": "models/vehicles/transport_vehicle_13.glb"
+    },
+    {
+      "id": "vehicles/transport_vehicle_14.glb",
+      "title": "Transport Vehicle 14",
+      "category": "vehicles",
+      "path": "models/vehicles/transport_vehicle_14.glb"
+    },
+    {
+      "id": "vehicles/transport_vehicle_15.glb",
+      "title": "Transport Vehicle 15",
+      "category": "vehicles",
+      "path": "models/vehicles/transport_vehicle_15.glb"
+    },
+    {
+      "id": "vehicles/transport_vehicle_16.glb",
+      "title": "Transport Vehicle 16",
+      "category": "vehicles",
+      "path": "models/vehicles/transport_vehicle_16.glb"
+    },
+    {
+      "id": "vehicles/transport_vehicle_17.glb",
+      "title": "Transport Vehicle 17",
+      "category": "vehicles",
+      "path": "models/vehicles/transport_vehicle_17.glb"
+    },
+    {
+      "id": "vehicles/transport_vehicle_18.glb",
+      "title": "Transport Vehicle 18",
+      "category": "vehicles",
+      "path": "models/vehicles/transport_vehicle_18.glb"
+    },
+    {
+      "id": "vehicles/transport_vehicle_19.glb",
+      "title": "Transport Vehicle 19",
+      "category": "vehicles",
+      "path": "models/vehicles/transport_vehicle_19.glb"
+    },
+    {
+      "id": "vehicles/transport_vehicle_20.glb",
+      "title": "Transport Vehicle 20",
+      "category": "vehicles",
+      "path": "models/vehicles/transport_vehicle_20.glb"
+    }
+  ]
+}
